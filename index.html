@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vishal Trading Zone | Official</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #10251c, #020504 75%);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Background Glow */
+body::before {
+    content: "";
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: #00ff8830;
+    filter: blur(130px);
+    border-radius: 50%;
+    animation: glow 4s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes glow {
+    from { transform: scale(.8); }
+    to { transform: scale(1.3); }
+}
+
+/* Main Card */
+.container {
+    position: relative;
+    text-align: center;
+    padding: 45px 20px;
+    width: 92%;
+    max-width: 520px;
+    border: 1px solid #00ff8880;
+    border-radius: 28px;
+    background: #07130ff0;
+    box-shadow:
+        0 0 45px #00ff8830,
+        inset 0 0 30px #00ff8810;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: perspective(700px)
+                   rotateX(25deg) translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: perspective(700px)
+                   rotateX(0);
+    }
+}
+
+/* Top Tag */
+.tag {
+    color: #00ff88;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* 3D Logo */
+.logo {
+    font-size: clamp(38px, 10vw, 60px);
+    font-weight: 1000;
+    line-height: 1.2;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff,
+        #aaffcc,
+        #00ff77,
+        #087b42
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter:
+        drop-shadow(0 5px 0 #034b2c)
+        drop-shadow(0 12px 12px #00ff8860);
+}
+
+.zone {
+    display: block;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin-top: 12px;
+    text-shadow: 0 0 20px #00ff88;
+}
+
+/* Divider */
+.line {
+    width: 75%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00ff88,
+        transparent
+    );
+
+    margin: 32px auto;
+}
+
+/* Message */
+.message {
+    font-size: 13px;
+    color: #b6c9bf;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+/* Subscribe Button */
+.subscribe {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #00ff88,
+        #008b4b
+    );
+
+    color: #00180c;
+    border-radius: 50px;
+
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-decoration: none;
+
+    box-shadow: 0 0 25px #00ff8870;
+    transition: .3s;
+}
+
+.subscribe:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px #00ff88;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    font-size: 10px;
+    color: #6f9280;
+    letter-spacing: 3px;
+}
+
+.free {
+    display: block;
+    margin-top: 14px;
+    color: #00ff88;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tag">
+        ◆ OFFICIAL TRADING COMMUNITY ◆
+    </div>
+
+    <div class="logo">
+        VISHAL
+        <span class="zone">TRADING ZONE</span>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="message">
+        THINK SMART • TRADE SMART • GROW BIG
+        <br>
+        LEARN • ANALYSE • IMPROVE
+
+        <br><br>
+
+        YOUR TRADING JOURNEY STARTS HERE
+    </div>
+
+    <a class="subscribe"
+       href="https://www.youtube.com/@vishaltradingzone98?sub_confirmation=1"
+       target="_blank"
+       rel="noopener noreferrer">
+
+       🚀 JOIN US – IT'S FREE
+
+    </a>
+
+    <span class="free">
+        100% FREE • EVERYONE IS WELCOME
+    </span>
+
+    <div class="footer">
+        ONE COMMUNITY • ONE VISION
+        <br><br>
+        INFINITE POSSIBILITIES
+    </div>
+
+</div>
+
+</body>
+</html>
